@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fokus-Garten</title>
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <div id="app">
+    <header>
+      <div class="brand">🌱 Fokus-Garten</div>
+      <div id="players" class="players"></div>
+      <div class="coins">🪙 <span id="coins">0</span></div>
+    </header>
+
+    <main>
+      <section class="garden-wrap">
+        <div class="tabs">
+          <button class="tab active" data-garden="user">Mein Garten</button>
+          <button class="tab" data-garden="server">Server-Garten</button>
+        </div>
+        <canvas id="garden"></canvas>
+        <div id="hint" class="hint">Wähle unten ein Werkzeug oder einen Samen.</div>
+      </section>
+
+      <aside>
+        <div class="card" id="timer-card">
+          <h2>Gemeinsamer Fokus</h2>
+          <div id="timer-display" class="timer">--:--</div>
+          <div id="timer-info" class="muted"></div>
+          <div id="timer-buttons" class="row wrap"></div>
+          <button id="timer-cancel" class="secondary hidden">Abbrechen</button>
+        </div>
+
+        <div class="card">
+          <h2>Werkzeug</h2>
+          <div id="tools" class="row wrap"></div>
+        </div>
+
+        <div class="card">
+          <h2>Samen</h2>
+          <div id="seeds" class="row wrap"></div>
+        </div>
+
+        <div class="card">
+          <h2>Shop</h2>
+          <div id="shop"></div>
+        </div>
+      </aside>
+    </main>
+  </div>
+
+  <div id="modal" class="modal hidden">
+    <div class="modal-box">
+      <h2 id="modal-title"></h2>
+      <div id="modal-body"></div>
+      <button id="modal-close">Super!</button>
+    </div>
+  </div>
+  <div id="toast" class="toast hidden"></div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

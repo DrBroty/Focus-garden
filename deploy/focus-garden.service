@@ -1,0 +1,14 @@
+[Unit]
+Description=Focus Garden Discord Activity
+After=network.target
+
+[Service]
+Type=simple
+User=focus
+WorkingDirectory=/opt/focus-garden
+ExecStart=/usr/bin/npm start
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

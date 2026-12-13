@@ -1,0 +1,5 @@
+# Ersetze spiel.deine-domain.de durch deine echte Domain.
+# Caddy holt das HTTPS-Zertifikat automatisch.
+spiel.deine-domain.de {
+	reverse_proxy localhost:3001
+}

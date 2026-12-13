@@ -1,11 +1,11 @@
 [Unit]
-Description=Fokus-Garten Discord Activity
+Description=Focus Garden Discord Activity
 After=network.target
 
 [Service]
 Type=simple
-User=fokus
-WorkingDirectory=/opt/fokus-garten
+User=focus
+WorkingDirectory=/opt/focus-garden
 ExecStart=/usr/bin/npm start
 Restart=always
 RestartSec=5

@@ -1,4 +1,4 @@
-# 🌱 Fokus-Garten (Arbeitstitel)
+# 🌱 Focus Garden
 
 Eine **Discord Activity**: Ihr startet sie zusammen im Sprachkanal, fokussiert gemeinsam mit einem Timer
 und bekommt danach Samen und Münzen. Damit wächst euer eigener Garten und ein gemeinsamer Server-Garten.
@@ -41,16 +41,16 @@ sudo apt update && sudo apt install -y nodejs npm caddy git build-essential
 node -v   # muss 22.12 oder höher sein
 
 # 2. Code holen
-sudo useradd -r -m -d /opt/fokus-garten fokus
-sudo -u fokus git clone https://github.com/DrBroty/focus-garden.git /opt/fokus-garten
-cd /opt/fokus-garten
-sudo -u fokus cp .env.example .env    # Werte eintragen, DEV_MODE=0 lassen
-sudo -u fokus npm install
-sudo -u fokus npm run build
+sudo useradd -r -m -d /opt/focus-garden focus
+sudo -u focus git clone https://github.com/DrBroty/focus-garden.git /opt/focus-garden
+cd /opt/focus-garden
+sudo -u focus cp .env.example .env    # Werte eintragen, DEV_MODE=0 lassen
+sudo -u focus npm install
+sudo -u focus npm run build
 
 # 3. Als Dienst starten
-sudo cp deploy/fokus-garten.service /etc/systemd/system/
-sudo systemctl enable --now fokus-garten
+sudo cp deploy/focus-garden.service /etc/systemd/system/
+sudo systemctl enable --now focus-garden
 
 # 4. HTTPS über Caddy (Domain in deploy/Caddyfile anpassen)
 sudo cp deploy/Caddyfile /etc/caddy/Caddyfile

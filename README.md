@@ -41,7 +41,8 @@ sudo apt update && sudo apt install -y nodejs npm caddy git build-essential
 node -v   # muss 22.12 oder höher sein
 
 # 2. Code holen
-sudo useradd -r -m -d /opt/focus-garden focus
+sudo useradd -r -m -s /usr/sbin/nologin focus
+sudo mkdir /opt/focus-garden && sudo chown focus: /opt/focus-garden
 sudo -u focus git clone https://github.com/DrBroty/focus-garden.git /opt/focus-garden
 cd /opt/focus-garden
 sudo -u focus cp .env.example .env    # Werte eintragen, DEV_MODE=0 lassen
